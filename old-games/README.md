@@ -8,6 +8,13 @@ An archive of early game projects and 3D experiments—starting with **Nordblade
 
 * **Project file:** `2005-Jul-28_2005-Jul-28_NORDBLADE.gam` (Jul 28, 2005)
 
+* **Screenshot:**
+
+<div align="center">
+  <img src="2026-Dec-10_NordBlade_2005.jpg" width="600" alt="Nordblade (Jul 28, 2005)">
+  <p><i>Nordblade — Jul 28, 2005</i></p>
+</div>
+
 ---
 
 ## 🚀 2006 — Delta 2
