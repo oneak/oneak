@@ -4,11 +4,13 @@
 
 # Hi, I'm Oneak 👋
 
-I build games, apps, and websites to keep learning, experimenting, and sharing what I discover.
+I build games, apps, and websites to keep learning, experimenting, and sharing what I discover. Digital art in all its forms has always fascinated me—imagination has never been the limit.
 
 ## 🎮 My Journey
 
-My creative journey started back in **2002–2003**, making early music tracks with my friend using **eJay** and **FL Studio**.
+After starting out on our family's old **IBM 286**, I got my first own Windows PC—an **IBM Pentium II**—around age 7 in **1999**. I loved drawing right away and made my first animations by putting numbered pictures into a folder and running the screensaver slideshow.
+
+In **2002–2003**, my creative experiments expanded into making early music tracks with my friend using **eJay** and **FL Studio**.
 
 In **2004**, I started coding websites on my own—with **Namo WebEditor** as my go-to tool for seeing code and preview side by side. Around the same time, watching my friend Purtsi make a zombie game in Klik & Play pulled me into game dev, leading to The Games Factory, a small team, and my own racing game in **2006**:
 
@@ -19,7 +21,7 @@ In **2004**, I started coding websites on my own—with **Namo WebEditor** as my
 
 ## 🚗 Unity & C# — Voxel Drive Kit
 
-Since 2018, I've focused on Unity and C# alongside web and software projects. My latest release, **Voxel Drive Kit**, combines voxel worlds, vehicles, and procedural generation.
+Since 2018, I've focused on Unity and C# alongside web and software projects. My latest release, **Voxel Drive Kit** (2026), combines voxel worlds, vehicles, and procedural generation.
 
 <div align="center">
   <a href="https://www.youtube.com/watch?v=atgEWvKAzog">
