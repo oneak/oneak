@@ -44,6 +44,6 @@ Since 2018, I've focused on Unity and C# alongside web and software projects. My
 <div align="center">
   <b>🌐 Find Me Online</b><br><br>
   <a href="https://www.artstation.com/oneak">ArtStation</a> •
-  <a href="https://realmmadness.itch.io">itch.io</a> •
+  <a href="https://www.instagram.com/realmmadness/">Instagram</a> •
   <a href="https://www.youtube.com/@realmmadness">YouTube</a>
 </div>
