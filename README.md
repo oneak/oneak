@@ -12,7 +12,9 @@ After starting out on our family's old **IBM 286** (where *King's Bounty* was th
 
 In **2002–2003**, my creative experiments expanded into making early music tracks with my friend using **eJay** and **FL Studio**.
 
-In **2004**, I started coding websites on my own—with **Namo WebEditor** as my go-to tool for seeing code and preview side by side. Around the same time, watching my friend **[Purtsi](https://purski.itch.io/)** make a zombie game in Klik & Play pulled me into game dev, leading to The Games Factory, a small team, and experimenting with various pseudo-3D and 3D game creation tools like **Jamagic** and **FPS Creator** in **2005**, followed by my own racing game in **2006**:
+In **2004**, I started coding websites on my own—with **Namo WebEditor** as my go-to tool for seeing code and preview side by side. That same year, watching my friend **[Purtsi](https://purski.itch.io/)** make a zombie game in Klik & Play got me into game dev, leading to a small team. 
+
+In **2005**, I experimented with pseudo-3D and 3D tools like **Jamagic** and **FPS Creator**, before building my own racing game with **The Games Factory** in **2006**:
 
 <div align="center">
   <img src="images/turborally.jpg" width="600" alt="Turbo Rally (2006)">
