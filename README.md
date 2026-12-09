@@ -4,26 +4,22 @@
 
 # Hi, I'm Oneak 👋
 
-I create games, applications, and websites to keep learning, experimenting, and sharing what I discover along the way.
+I build games, apps, and websites to keep learning, experimenting, and sharing what I discover.
 
-## 🎮 My Game Development Journey
+## 🎮 My Journey
 
-My game development journey started in 2004, when I watched my friend Purtsi make a zombie game with Klik & Play. We soon moved on to The Games Factory and started a small game development team.
+My creative journey started back in **2002–2003**, making early music tracks with my friend using **eJay** and **FL Studio**.
 
-In 2006, I created my own racing game:
+In **2004**, I started coding websites on my own—with **Namo WebEditor** as my go-to tool for seeing code and preview side by side. Around the same time, watching my friend Purtsi make a zombie game in Klik & Play pulled me into game dev, leading to The Games Factory, a small team, and my own racing game in **2006**:
 
 <div align="center">
   <img src="images/turborally.jpg" width="600" alt="Turbo Rally (2006)">
   <p><i>Turbo Rally (2006)</i></p>
 </div>
 
-## 🏎️ Unity & C#
+## 🚗 Unity & C# — Voxel Drive Kit
 
-I've been working with Unity and C# since 2018, creating games, tools, and technical experiments alongside my other software and web development projects.
-
-## 🚗 Latest Release: Voxel Drive Kit
-
-My latest Unity project combines voxel worlds, vehicles, and procedural environment generation.
+Since 2018, I've focused on Unity and C# alongside web and software projects. My latest release, **Voxel Drive Kit**, combines voxel worlds, vehicles, and procedural generation.
 
 <div align="center">
   <a href="https://www.youtube.com/watch?v=atgEWvKAzog">
@@ -34,14 +30,11 @@ My latest Unity project combines voxel worlds, vehicles, and procedural environm
 
 ## 🛠️ What I Do
 
-- **Game Development:** Unity and interactive experiences.
-- **Programming:** C#, applications, and development tools.
-- **Procedural Generation:** Dynamic worlds and environments.
+- **Games:** Unity, interactive experiences, and procedural worlds.
+- **Code & Tools:** C#, web apps, and open-source experiments.
 - **Technical Art:** Shaders, mesh deformation, and visual effects.
-- **Web Development:** Websites and browser-based applications.
-- **Open Source:** Sharing code and experiments.
 
-## 🌐 Find Me Online
+## 🌐 Links
 
 - [ArtStation](https://www.artstation.com/oneak)
 - [itch.io](https://realmmadness.itch.io)
