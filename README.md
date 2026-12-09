@@ -4,7 +4,7 @@
 
 # Hi, I'm Oneak 👋
 
-I make games, apps, and websites, and experiment with digital art, from voxel worlds in Unity to full-stack apps with their own backends.
+I make games, apps, and websites, and experiment with digital art, from procedural worlds in Unity to full-stack apps with their own backends.
 
 ## 🎮 My Journey
 
