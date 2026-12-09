@@ -10,7 +10,7 @@ I make games, apps, and websites, and experiment with digital art, from procedur
 
 I started on our family's old IBM 286 (King's Bounty was my favorite there) and got my own Windows PC, an IBM Pentium II, around age 7 in 1999. Back then I played classics and Half-Life mods like Counter-Strike, Vampire Slayer, and They Hunger, liked drawing, and made my first "animations" by putting numbered images in a folder and running a screensaver slideshow.
 
-In 2002–2003 my friend and I made early tracks in eJay and FL Studio. In 2003, watching my friend [Purtsi](https://purski.itch.io/) make a zombie game in Klik & Play also got me into making games—with our earliest `.gam` projects dating back to that summer. At school we swapped `.gam` files on floppy disks, and we ended up in a small team entering game making competitions.
+In 2002–2003 my friend and I made early tracks in eJay and FL Studio. In 2003, watching my friend [Purtsi](https://purski.itch.io/) make a zombie game in Klik & Play also got me into making games—with our earliest `.gam` projects dating back to that summer. At school we swapped our projects on floppy disks, and we ended up in a small team entering game making competitions.
 
 In 2004 I started coding websites on my own with Namo WebEditor, which had a handy side-by-side code and preview.
 
