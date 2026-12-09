@@ -12,7 +12,7 @@ I started on our family's old IBM 286 (King's Bounty was my favorite there) and 
 
 In 2002–2003 my friend and I made early tracks in eJay and FL Studio.
 
-In 2004 I started coding websites on my own with Namo WebEditor because I could see the code and preview at the same time. That same year, watching my friend [Purtsi](https://purski.itch.io/) make a zombie game in Klik & Play got me into making games too, and we ended up in a small team. 
+In 2004 I started coding websites on my own with Namo WebEditor, which had a handy side-by-side code and preview. That same year, watching my friend [Purtsi](https://purski.itch.io/) make a zombie game in Klik & Play got me into making games too, and we ended up in a small team.
 
 In 2005 I tried pseudo-3D and 3D tools like Jamagic and FPS Creator, though 3D mostly stayed at the experimenting stage, and in 2006 I made my own racing game in The Games Factory:
 
