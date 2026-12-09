@@ -27,7 +27,7 @@ Since 2018 I've worked mostly with Unity and C#, alongside web and software proj
 
 <div align="center">
   <a href="https://www.youtube.com/watch?v=atgEWvKAzog">
-    <img src="https://img.youtube.com/vi/atgEWvKAzog/hqdefault.jpg" width="600" alt="Voxel Drive Kit gameplay video">
+    <img src="images/voxeldrivekit.jpg" width="600" alt="Voxel Drive Kit gameplay video">
   </a>
   <p><i>▶ Watch the Voxel Drive Kit video on YouTube</i></p>
 </div>
