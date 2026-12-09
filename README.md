@@ -8,7 +8,7 @@ I build games, apps, and websites to keep learning, experimenting, and sharing w
 
 ## 🎮 My Journey
 
-After starting out on our family's old **IBM 286**, I got my first own Windows PC—an **IBM Pentium II**—around age 7 in **1999**. I loved drawing right away and made my first animations by putting numbered pictures into a folder and running the screensaver slideshow.
+After starting out on our family's old **IBM 286** (where *King's Bounty* was the absolute favorite), I got my first own Windows PC—an **IBM Pentium II**—around age 7 in **1999**. Alongside playing classics and *Half-Life* mods like *Counter-Strike*, *Vampire Slayer*, and *They Hunger*, I loved drawing and made my first animations by putting numbered pictures into a folder and running the screensaver slideshow.
 
 In **2002–2003**, my creative experiments expanded into making early music tracks with my friend using **eJay** and **FL Studio**.
 
@@ -32,18 +32,16 @@ Since 2018, I've focused on Unity and C# alongside web and software projects. My
 
 ## 🛠️ What I Do
 
-- **Games:** Unity, interactive experiences, and procedural worlds.
-- **Code & Tools:** C#, web apps, and open-source experiments.
-- **Technical Art:** Shaders, mesh deformation, and visual effects.
-
-## 🌐 Links
-
-- [ArtStation](https://www.artstation.com/oneak)
-- [itch.io](https://realmmadness.itch.io)
-- [YouTube](https://www.youtube.com/@realmmadness)
+- **Games:** Unity, interactive experiences, procedural worlds, plus game assets and templates on **[itch.io](https://realmmadness.itch.io)**.
+- **Code & Tools:** C#, web apps, open-source experiments, and tutorials in my **[Code Collection](https://github.com/oneak/Code-Collection)**.
+- **Technical Art:** Shaders, mesh deformation, visual effects, and creative web art in my **[repositories](https://github.com/oneak?tab=repositories)**.
+- **Mentoring & Team Building:** Teaching game programming to IT vocational school interns—resulting in **[Summer Games](https://realmmadness.itch.io/summer-games)**, a collection of games built together that became the springboard for our game team.
 
 ---
 
 <div align="center">
-  <i>Learning by creating, sharing, and experimenting.</i>
+  <b>🌐 Find Me Online</b><br><br>
+  <a href="https://www.artstation.com/oneak">ArtStation</a> •
+  <a href="https://realmmadness.itch.io">itch.io</a> •
+  <a href="https://www.youtube.com/@realmmadness">YouTube</a>
 </div>
