@@ -19,6 +19,7 @@ In 2005 I tried pseudo-3D and 3D tools like Jamagic and FPS Creator, though 3D m
 <div align="center">
   <img src="images/turborally.jpg" width="600" alt="Turbo Rally (2006)">
   <p><i>Turbo Rally (2006)</i></p>
+  <p>👉 <a href="old-games/README.md"><b>Check out old games and 3D experiments (2005–2007) →</b></a></p>
 </div>
 
 ## 🚗 Unity & C# — Voxel Drive Kit
