@@ -47,7 +47,7 @@ The current version is a full rebuild in Unity. For this one I also built a logi
 ## 🛠️ What I Do
 
 - **Games:** Unity, procedural worlds, plus game assets and templates on [itch.io](https://realmmadness.itch.io).
-- **Full-Stack:** Mobile and PC apps with Unity and Python, with backend and frontend built and maintained by me, including login systems, licensing, and security from the start.
+- **Full-Stack:** Login frontends in Unity, Python, and Groovy for mobile and PC apps, with the backend, licensing, maintenance, and security.
 - **Code & Tools:** C#, web apps, open-source experiments, and tutorials in [Code Collection](https://github.com/oneak/Code-Collection).
 - **Technical Art:** Shaders, mesh deformation, visual effects, and experimental web pages in my [repositories](https://github.com/oneak?tab=repositories).
 - **Interns & Team:** Running RM Academy, a game dev bootcamp for IT vocational school interns. [Summer Games](https://realmmadness.itch.io/summer-games) is where they learn by doing, and where their work gets them a spot on the team.
