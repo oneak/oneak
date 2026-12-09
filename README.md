@@ -50,7 +50,7 @@ The current version is a full rebuild in Unity. For this one I also built a logi
 - **Full-Stack:** Mobile and PC apps with Unity and Python, with backend and frontend built and maintained by me, including login systems, licensing, and security from the start.
 - **Code & Tools:** C#, web apps, open-source experiments, and tutorials in [Code Collection](https://github.com/oneak/Code-Collection).
 - **Technical Art:** Shaders, mesh deformation, visual effects, and experimental web pages in my [repositories](https://github.com/oneak?tab=repositories).
-- **Interns & Team:** Teaching game programming to IT vocational school interns, which led to [Summer Games](https://realmmadness.itch.io/summer-games) and grew into our game team.
+- **Interns & Team:** Running RM Academy, a game dev bootcamp for IT vocational school interns. [Summer Games](https://realmmadness.itch.io/summer-games) is where they learn by doing, and where their work gets them a spot on the team.
 
 ---
 
