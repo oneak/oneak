@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="images/logo.png" width="600" alt="Oneak Logo">
+  <img src="images/logo.jpg" width="600" alt="Oneak Logo">
 </div>
 
 # Hi, I'm Oneak 👋
