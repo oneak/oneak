@@ -8,18 +8,12 @@ I make games, apps, and websites, and experiment with digital art, from procedur
 
 ## 🎮 My Journey
 
-I started on our family's old IBM 286 (King's Bounty was my favorite there) and got my own Windows PC, an IBM Pentium II, around age 7 in 1999. Back then I played classics and Half-Life mods like Counter-Strike, Vampire Slayer, and They Hunger, liked drawing, and made my first "animations" by putting numbered images in a folder and running a screensaver slideshow.
-
-In 2002–2003 my friend and I made early tracks in eJay and FL Studio. In 2003, watching my friend [Purtsi](https://purski.itch.io/) make a zombie game in Klik & Play also got me into making games—with our earliest `.gam` projects dating back to that summer. At school we swapped our projects on floppy disks, and we ended up in a small team entering game making competitions.
-
-In 2004 I started coding websites on my own with Namo WebEditor, which had a handy side-by-side code and preview.
-
-In 2005 I tried pseudo-3D and 3D tools like Jamagic and FPS Creator, though 3D mostly stayed at the experimenting stage, and in 2006 I made my own racing game in The Games Factory:
+I started on our family's old IBM 286 (*King's Bounty* was my favorite) and got my own IBM Pentium II around age 7 in 1999. That sparked a lifelong curiosity for making things—from early beats in eJay and FL Studio (2002–2003) and Klik & Play projects with [Purtsi](https://purski.itch.io/) in 2003, to building websites in Namo WebEditor (2004) and experimenting with 3D and racing games in The Games Factory (2005–2006).
 
 <div align="center">
   <img src="images/turborally.jpg" width="600" alt="Turbo Rally (2006)">
   <p><i>Turbo Rally (2006)</i></p>
-  <p>👉 <a href="old-games/README.md"><b>Check out old games and 3D experiments (2005–2007) →</b></a></p>
+  <p>👉 <a href="old-games/README.md"><b>Read the full story & check out old games (2005–2007) →</b></a></p>
 </div>
 
 ## 🚗 Unity & C# — Voxel Drive Kit
